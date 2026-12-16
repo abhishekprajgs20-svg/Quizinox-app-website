@@ -1,0 +1,17 @@
+# Render "Blueprint": New + → Blueprint → pick this repo. (Or create a Web Service by hand with the same commands.)
+services:
+  - type: web
+    name: quizinox
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      # Optional (instead of / in addition to the ai-keys/ folder):
+      # - key: GEMINI_API_KEYS      (comma separated)
+      # - key: GROQ_API_KEYS        (comma separated)
+      # - key: QX_ACCESS_CODE       (a password visitors must enter before using AI)

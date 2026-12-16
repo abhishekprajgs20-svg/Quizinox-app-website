@@ -1,0 +1,28 @@
+{
+  "name": "quizinox-web",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QUIZINOX as a website: static app + AI/fetch server (Vercel or Render)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "server": "node server/index.js",
+    "test": "node scripts/selftest.mjs"
+  },
+  "dependencies": {
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/filesystem": "^7.0.0",
+    "@capacitor/share": "^7.0.0",
+    "jspdf": "^3.0.3",
+    "pdfjs-dist": "^5.4.394"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}
