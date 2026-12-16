@@ -1,0 +1,3 @@
+# Paste your Google Gemini API keys here — ONE KEY PER LINE (get them at https://aistudio.google.com/apikey).
+# Lines starting with # are ignored. You can add as many keys as you like; the server rotates between them.
+# Optional label:   Account 2 = AIzaSy...

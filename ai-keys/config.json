@@ -1,0 +1,13 @@
+{
+  "mode": "multi",
+  "models": {
+    "gemini": "gemini-3.5-flash",
+    "groq": "openai/gpt-oss-20b"
+  },
+  "allowUserChoice": true,
+  "fallback": true,
+  "accessCode": "",
+  "perMinute": 40,
+  "perDay": 2000,
+  "fetchPerMinute": 90
+}
