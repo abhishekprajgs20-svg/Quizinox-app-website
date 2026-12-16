@@ -1,0 +1,2 @@
+{ "name": "QUIZINOX", "short_name": "QUIZINOX", "description": "Quizzes, mock tests, OMR, AI tutor and a complete UPSC preparation suite", "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#0b1020", "theme_color": "#0b1020",
+  "icons": [ { "src": "/quizinox-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" } ] }
